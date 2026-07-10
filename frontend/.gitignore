@@ -1,0 +1,70 @@
+# ==========================
+# Python
+# ==========================
+.venv/
+venv/
+backend/venv/
+__pycache__/
+*.pyc
+
+# ==========================
+# Environment
+# ==========================
+.env
+.env.*
+backend/.env
+
+# ==========================
+# Node
+# ==========================
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# ==========================
+# Build
+# ==========================
+dist/
+build/
+
+# ==========================
+# YOLO / AI Models
+# ==========================
+*.pt
+*.pth
+*.onnx
+*.engine
+*.pkl
+*.joblib
+
+# ==========================
+# YOLO Outputs
+# ==========================
+runs/
+backend/runs/
+detections/
+backend/detections/
+
+# ==========================
+# Datasets
+# ==========================
+datasets/
+backend/datasets/
+
+# ==========================
+# Videos
+# ==========================
+backend/uploads/*.mp4
+backend/uploads/*.avi
+backend/uploads/*.mov
+backend/uploads/*.mkv
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# Logs
+# ==========================
+*.log
